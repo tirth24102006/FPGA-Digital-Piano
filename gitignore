@@ -1,0 +1,31 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.srcs/
+webtalk*
+vivado*.zip
+
+# Simulation output
+dump.vcd
+*.wdb
+xsim.dir/
+
+# Python / MATLAB / OS
+__pycache__/
+*.pyc
+*.asv
+.DS_Store
+Thumbs.db
+
+# Keep the final bitstream
+!bitstream/*.bit
