@@ -186,6 +186,7 @@ Timing is fully met (all slacks positive, 1,141 setup/hold endpoints). The desig
 - Notes are one-shot and monophonic (only one note at a time).
 - Switch inputs are not synchronized to the clock or debounced.
 - Possible extensions: polyphonic mixing, I2S/DAC output, ADSR envelope, more octaves, MIDI input.
+- it can be made using addition of different sinusoidal wave rather than storing pre recorded data.
 
 ## Author
 
