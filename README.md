@@ -4,7 +4,7 @@ A 7-note digital piano implemented in Verilog on the **Xilinx Artix-7 XC7A100T-C
 
 > Verified in simulation, synthesis, implementation and bitstream generation, and tested on hardware.
 
---- 
+---  
 
 ## Features
 
