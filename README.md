@@ -3,7 +3,7 @@
 A 7-note digital piano implemented in Verilog on the **Xilinx Artix-7 XC7A100T-CSG324-1** FPGA. Pre-recorded notes are stored in on-chip Block RAM (BRAM) as 16-bit samples at 8 kHz and played back through a PWM audio output on the board's audio jack. Switches select the note, and LEDs plus the 7-segment display show which note is active.
 
 > Verified in simulation, synthesis, implementation and bitstream generation, and tested on hardware.
-
+ 
 ---  
 
 ## Features
